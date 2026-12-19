@@ -1,0 +1,18 @@
+services:
+  persian-rag-api:
+    build: .
+    container_name: persian-rag-api
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data:ro
+      - rag_index:/app/.rag_index
+    extra_hosts:
+      # Allows reaching a local llama.cpp / Ollama / vLLM server running on the host
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped
+
+volumes:
+  rag_index:
