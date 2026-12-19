@@ -1,0 +1,30 @@
+{"id": "q01", "category": "normalization", "query": "چرا تفاوت حروف عربي ي و ك و نيم فاصله در جستجوي فارسي مشكل ايجاد ميكند؟", "relevant_doc_ids": ["rag-02"]}
+{"id": "q02", "category": "rag", "query": "مزایای قطعه‌بندی جمله‌محور نسبت به قطعه‌بندی ثابت در اسناد فارسی چیست؟", "relevant_doc_ids": ["rag-03"]}
+{"id": "q03", "category": "retrieval", "query": "فرمول الگوریتم Reciprocal Rank Fusion در جستجوی ترکیبی چگونه کار می‌کند؟", "relevant_doc_ids": ["rag-04"]}
+{"id": "q04", "category": "retrieval", "query": "تاثیر استفاده از Cross-Encoder و بازرتبه‌بندی مرحله دوم روی MRR چیست؟", "relevant_doc_ids": ["rag-05"]}
+{"id": "q05", "category": "embeddings", "query": "کدام مدل‌های امبدینگ چندزبانه برای زبان فارسی مناسب هستند؟", "relevant_doc_ids": ["rag-06"]}
+{"id": "q06", "category": "vectorstore", "query": "تفاوت ChromaDB و Qdrant و FAISS در نگهداری بردارها چیست؟", "relevant_doc_ids": ["rag-07"]}
+{"id": "q07", "category": "evaluation", "query": "تفاوت معیارهای Recall@5 و MRR و nDCG در ارزیابی بازیابی اطلاعات چیست؟", "relevant_doc_ids": ["rag-08"]}
+{"id": "q08", "category": "security", "query": "چگونه در چت‌بات‌های RAG از حملات Prompt Injection داخل اسناد جلوگیری کنیم؟", "relevant_doc_ids": ["rag-09"]}
+{"id": "q09", "category": "architecture", "query": "چطور از نشت تاریخچه گفتگو بین کاربران هم‌زمان جلوگیری می‌شود؟", "relevant_doc_ids": ["rag-10"]}
+{"id": "q10", "category": "evaluation", "query": "سیستم RAG در صورت نبود سند مرتبط چه رفتاری باید داشته باشد؟", "relevant_doc_ids": ["rag-11"]}
+{"id": "q11", "category": "local-llm", "query": "چطور مدل‌های GGUF را روی کارت گرافیک ۸ و ۱۶ گیگابایتی محلی اجرا کنیم؟", "relevant_doc_ids": ["llm-01"]}
+{"id": "q12", "category": "local-llm", "query": "نقش پارامتر moe-cache-mib در افزایش سرعت مدل‌های MoE چیست؟", "relevant_doc_ids": ["llm-02"]}
+{"id": "q13", "category": "local-llm", "query": "روش Speculative Decoding و ngram-mod چگونه سرعت تولید متن را بالا می‌برد؟", "relevant_doc_ids": ["llm-03"]}
+{"id": "q14", "category": "local-llm", "query": "چه زمانی vLLM با PagedAttention بهتر از llama.cpp است؟", "relevant_doc_ids": ["llm-04"]}
+{"id": "q15", "category": "local-llm", "query": "کوانتایزیشن Q4_K_M چقدر مصرف حافظه VRAM را کم می‌کند؟", "relevant_doc_ids": ["llm-05"]}
+{"id": "q16", "category": "architecture", "query": "برای دانش سازمانی متغیر، RAG بهتر است یا Fine-tuning؟", "relevant_doc_ids": ["llm-06", "rag-01"]}
+{"id": "q17", "category": "agents", "query": "کاربرد سرورهای فقط-خواندنی MCP در اتصال به داشبوردها و تیکت‌های پشتیبانی چیست؟", "relevant_doc_ids": ["agent-01"]}
+{"id": "q18", "category": "enterprise", "query": "سیستم Smart Triage چگونه زمان در جریان قرار گرفتن تیکت‌ها را ۳ برابر سریع‌تر می‌کند؟", "relevant_doc_ids": ["agent-02"]}
+{"id": "q19", "category": "enterprise", "query": "نرخ کاهش سرویس یا Service Deflection در چت‌بات مشتریان چگونه محاسبه می‌شود؟", "relevant_doc_ids": ["agent-03"]}
+{"id": "q20", "category": "backend", "query": "چرا FastAPI و SQLAlchemy ناهمگام برای سرویس‌های هوش مصنوعی مناسب‌اند؟", "relevant_doc_ids": ["backend-01"]}
+{"id": "q21", "category": "backend", "query": "چرا تغییرات جدول‌های PostgreSQL باید فقط از طریق Alembic انجام شود؟", "relevant_doc_ids": ["backend-02"]}
+{"id": "q22", "category": "backend", "query": "الگوی Single-Flight چگونه از اجرای تکراری درخواست‌های هم‌زمان جلوگیری می‌کند؟", "relevant_doc_ids": ["backend-04"]}
+{"id": "q23", "category": "statistics", "query": "مدل Dixon-Coles چگونه با xG مشکل نتایج کم‌گل در پیش‌بینی فوتبال را حل می‌کند؟", "relevant_doc_ids": ["stats-01"]}
+{"id": "q24", "category": "statistics", "query": "چرا Brier Score و Log Loss از Hit Rate برای ارزیابی مدل احتمالاتی بهترند؟", "relevant_doc_ids": ["stats-02"]}
+{"id": "q25", "category": "applications", "query": "چگونه فایل نقشه DXF با libredwg و ایجنت LLM برای قیمت‌گذاری برش لیزر تحلیل می‌شود؟", "relevant_doc_ids": ["cad-01"]}
+{"id": "q26", "category": "colloquial", "query": "وقتی کاربرا همزمان یه درخواست سنگین میفرستن چطوری سرور نترکه و فقط یه بار پردازش شه؟", "relevant_doc_ids": ["backend-04"]}
+{"id": "q27", "category": "colloquial", "query": "اگه سند مرتبط پیدا نشد چت بات نباید جواب الکی و ساختگی بده، اسم این روش چیه؟", "relevant_doc_ids": ["rag-11"]}
+{"id": "q28", "category": "multi_doc", "query": "چطور سرعت اجرای مدل محلی روی کارت گرافیک 16 گیگ رو بالا ببریم؟", "relevant_doc_ids": ["llm-01", "llm-02", "llm-03"]}
+{"id": "q29", "category": "colloquial", "query": "میخوام با دوستام وسط شهر قرار بذارم که مترو و بی آر تی هم حساب شه چطوری بهینه میشه؟", "relevant_doc_ids": ["geo-01"]}
+{"id": "q30", "category": "multi_doc", "query": "مراحل کلیدی ساخت و ارزیابی سیستم جستجوی اسناد فارسی شامل نرمال‌سازی، ترکیب و رتبه‌بندی چیه؟", "relevant_doc_ids": ["rag-02", "rag-04", "rag-05", "rag-08"]}

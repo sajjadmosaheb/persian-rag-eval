@@ -1,0 +1,57 @@
+{
+  "tool": "persian-rag-eval",
+  "version": "0.1.0",
+  "corpus": "data/sample_corpus.jsonl",
+  "queries": "data/eval_queries.jsonl",
+  "num_documents": 30,
+  "num_chunks": 30,
+  "num_queries": 30,
+  "embedder": "hashed-subword-384d",
+  "chunk_size": 450,
+  "results": [
+    {
+      "strategy": "bm25",
+      "num_queries": 30,
+      "recall_at_1": 0.8611,
+      "recall_at_3": 0.9722,
+      "recall_at_5": 0.9833,
+      "mrr_at_5": 0.95,
+      "ndcg_at_5": 0.9557,
+      "latency_p50_ms": 0.046,
+      "latency_p95_ms": 0.063
+    },
+    {
+      "strategy": "dense",
+      "num_queries": 30,
+      "recall_at_1": 0.8694,
+      "recall_at_3": 0.9833,
+      "recall_at_5": 0.9917,
+      "mrr_at_5": 0.9667,
+      "ndcg_at_5": 0.9683,
+      "latency_p50_ms": 0.487,
+      "latency_p95_ms": 0.54
+    },
+    {
+      "strategy": "hybrid",
+      "num_queries": 30,
+      "recall_at_1": 0.8694,
+      "recall_at_3": 0.9722,
+      "recall_at_5": 0.9917,
+      "mrr_at_5": 0.9667,
+      "ndcg_at_5": 0.9655,
+      "latency_p50_ms": 0.548,
+      "latency_p95_ms": 0.602
+    },
+    {
+      "strategy": "hybrid_rerank",
+      "num_queries": 30,
+      "recall_at_1": 0.8611,
+      "recall_at_3": 0.9722,
+      "recall_at_5": 0.9917,
+      "mrr_at_5": 0.95,
+      "ndcg_at_5": 0.9587,
+      "latency_p50_ms": 2.939,
+      "latency_p95_ms": 3.12
+    }
+  ]
+}
